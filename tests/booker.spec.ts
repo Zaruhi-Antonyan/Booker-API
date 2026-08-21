@@ -251,9 +251,19 @@ test.describe.serial('API restful - booker', () => {
       const data = await response.json();
       expect(data.firstname).toBeDefined();
       expect(data.lastname).toBeDefined();
+      expect(data.firstname).toBeDefined();
+      expect(data.lastname).toBeDefined();
+      expect(data.totalprice).toBeDefined();
+      expect(data.depositpaid).toBeDefined();
+      expect(data.bookingdates).toBeDefined();
+      expect(data.additionalneeds).toBeDefined();
 
       expect(typeof data.firstname).toBe('string');
       expect(typeof data.lastname).toBe('string');
+      expect(typeof data.totalprice).toBe('number');
+      expect(typeof data.depositpaid).toBe('boolean');
+      expect(typeof data.bookingdates).toBe('object');
+      expect(typeof data.additionalneeds).toBe('string');
 
       expect(data.firstname).toBe(partialUpdateData.firstname);
       expect(data.lastname).toBe(partialUpdateData.lastname);
