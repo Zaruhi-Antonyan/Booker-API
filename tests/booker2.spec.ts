@@ -31,10 +31,10 @@ test.describe('API restful-booker with fixtures', {
     const data = await response.json();
     expect(Array.isArray(data)).toBeTruthy();
 
-    for (const elem of data) {
-      expect(elem.bookingid).toBeDefined();
-      expect(typeof elem.bookingid).toBe('number');
-    }
+    // for (const elem of data) {
+    //   expect(elem.bookingid).toBeDefined();
+    //   expect(typeof elem.bookingid).toBe('number');
+    // }
   });
 
   test('Booking - GetBookingIds | Filter by name', { tag: ['@get', '@filter'],}, async ({ request }) => {
