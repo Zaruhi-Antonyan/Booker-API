@@ -1,4 +1,4 @@
-import { test, expect, baseUrl } from './fixtures';
+import { test, expect, baseUrl } from '../fixtures';
 
 test.describe('API restful-booker with fixtures', {
   tag: '@api',
@@ -199,6 +199,4 @@ test.describe('API restful-booker with fixtures', {
     expect(response.ok()).toBeTruthy();
     expect(response.status()).toBe(201);
   });
-
-
 });
